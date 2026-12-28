@@ -12,7 +12,7 @@
 > 4. **免責聲明**：若因使用本資料庫所產生之任何損害，本會一概不負任何責任。
 > 5. **核心授權**：除下方「二、底本來源與授權分類」中特別註明不適用之文獻外，本資料庫未特別說明處皆採用「Creative Commons 姓名標示-非商業性-相同方式分享 4.0 國際授權條款」釋出。
 
-該頁第二節把《大正新脩大藏經》（大藏出版株式會社 ©）第一冊至第八十五冊和《卍新纂續藏經》第一冊至第九十冊、《嘉興大藏經》（新文豐出版公司）第一冊至第四十冊列為以創用 CC 條款開放的文獻，並說明超出授權範圍的利用（如商業利用或改作）要逕洽各著作權人或原出版單位。
+該頁第二節把《大正新脩大藏經》（大藏出版株式會社 ©）第一冊至第八十五冊和《卍新纂續藏經》第一冊至第九十冊、《嘉興大藏經》（新文豐出版公司）第一冊至第四十冊、《大藏經補編》（藍吉富 ©）第一冊至第三十六冊列為以創用 CC 條款開放的文獻，並說明超出授權範圍的利用（如商業利用或改作）要逕洽各著作權人或原出版單位。
 
 授權條款：<https://creativecommons.org/licenses/by-nc-sa/4.0/>
 
@@ -101,8 +101,48 @@ CBETA XML TEI P5。這裡只節錄引用的段落，沒有收錄全文。
 | 地藏本願經科註，清 靈椉輯 | 卍續藏第 21 冊 No. 384 | [X21n0384](https://github.com/cbeta-org/xml-p5/blob/master/X/X21/X21n0384.xml) | 2026-08-05 |
 | 讚禮地藏菩薩懺願儀，明 智旭述 | 卍續藏第 74 冊 No. 1486 | [X74n1486](https://github.com/cbeta-org/xml-p5/blob/master/X/X74/X74n1486.xml) | 2026-08-05 |
 | 佛說地藏菩薩發心因緣十王經，唐 藏川述 | 卍續藏第 1 冊 No. 20 | [X01n0020](https://github.com/cbeta-org/xml-p5/blob/master/X/X01/X01n0020.xml) | 2026-11-16 |
+| 一切經音義，唐 慧琳撰 | 大正藏第 54 冊 No. 2128 | [T54n2128](https://github.com/cbeta-org/xml-p5/blob/master/T/T54/T54n2128.xml) | 2026-08-05 |
+| 修行本起經，後漢 竺大力共康孟詳譯 | 大正藏第 3 冊 No. 184 | [T03n0184](https://github.com/cbeta-org/xml-p5/blob/master/T/T03/T03n0184.xml) | 2026-08-05 |
+| 過去現在因果經，劉宋 求那跋陀羅譯 | 大正藏第 3 冊 No. 189 | [T03n0189](https://github.com/cbeta-org/xml-p5/blob/master/T/T03/T03n0189.xml) | 2026-08-05 |
+| 長阿含經，後秦 佛陀耶舍共竺佛念譯 | 大正藏第 1 冊 No. 1 | [T01n0001](https://github.com/cbeta-org/xml-p5/blob/master/T/T01/T01n0001.xml) | 2026-08-05 |
+| 勅修百丈清規，元 德煇重編 | 大正藏第 48 冊 No. 2025 | [T48n2025](https://github.com/cbeta-org/xml-p5/blob/master/T/T48/T48n2025.xml) | 2026-11-16 |
+| 藥師本願功德經講記，民國 釋太虛著 | 太虛大師全書第 14 冊 No. 7 | [TX14n0007](https://github.com/cbeta-org/xml-p5/blob/master/TX/TX14/TX14n0007.xml) | 2026-08-05 |
+| 佛說阿彌陀經，姚秦 鳩摩羅什譯 | 大正藏第 12 冊 No. 366 | [T12n0366](https://github.com/cbeta-org/xml-p5/blob/master/T/T12/T12n0366.xml) | 2026-08-05 |
+| 四教義，隋 智顗撰 | 大正藏第 46 冊 No. 1929 | [T46n1929](https://github.com/cbeta-org/xml-p5/blob/master/T/T46/T46n1929.xml) | 2026-08-05 |
+| 方廣大莊嚴經，唐 地婆訶羅譯 | 大正藏第 3 冊 No. 187 | [T03n0187](https://github.com/cbeta-org/xml-p5/blob/master/T/T03/T03n0187.xml) | 2026-11-01 |
+| 雜阿含經，劉宋 求那跋陀羅譯 | 大正藏第 2 冊 No. 99 | [T02n0099](https://github.com/cbeta-org/xml-p5/blob/master/T/T02/T02n0099.xml) | 2026-11-16 |
+| 四分律，姚秦 佛陀耶舍共竺佛念等譯 | 大正藏第 22 冊 No. 1428 | [T22n1428](https://github.com/cbeta-org/xml-p5/blob/master/T/T22/T22n1428.xml) | 2026-10-29 |
+| 中阿含經，東晉 瞿曇僧伽提婆譯 | 大正藏第 1 冊 No. 26 | [T01n0026](https://github.com/cbeta-org/xml-p5/blob/master/T/T01/T01n0026.xml) | 2026-08-05 |
+| 佛說稻芉經，闕譯 | 大正藏第 16 冊 No. 709 | [T16n0709](https://github.com/cbeta-org/xml-p5/blob/master/T/T16/T16n0709.xml) | 2026-08-05 |
+| 增壹阿含經，東晉 瞿曇僧伽提婆譯 | 大正藏第 2 冊 No. 125 | [T02n0125](https://github.com/cbeta-org/xml-p5/blob/master/T/T02/T02n0125.xml) | 2026-08-05 |
+| 佛本行集經，隋 闍那崛多譯 | 大正藏第 3 冊 No. 190 | [T03n0190](https://github.com/cbeta-org/xml-p5/blob/master/T/T03/T03n0190.xml) | 2026-08-19 |
+| 六祖大師法寶壇經，元 宗寶編 | 大正藏第 48 冊 No. 2008 | [T48n2008](https://github.com/cbeta-org/xml-p5/blob/master/T/T48/T48n2008.xml) | 2026-10-30 |
+| 佛垂般涅槃略說教誡經，姚秦 鳩摩羅什譯 | 大正藏第 12 冊 No. 389 | [T12n0389](https://github.com/cbeta-org/xml-p5/blob/master/T/T12/T12n0389.xml) | 2026-08-05 |
+| 佛所行讚，馬鳴菩薩造，北涼 曇無讖譯 | 大正藏第 4 冊 No. 192 | [T04n0192](https://github.com/cbeta-org/xml-p5/blob/master/T/T04/T04n0192.xml) | 2026-08-05 |
+| 歷代三寶紀，隋 費長房撰 | 大正藏第 49 冊 No. 2034 | [T49n2034](https://github.com/cbeta-org/xml-p5/blob/master/T/T49/T49n2034.xml) | 2026-11-16 |
+| 禪林象器箋，日本 無著道忠著 | 大藏經補編第 19 冊 No. 103 | [B19n0103](https://github.com/cbeta-org/xml-p5/blob/master/B/B19/B19n0103.xml) | 2026-08-18 |
+| 佛說灌洗佛形像經，西晉 法炬譯 | 大正藏第 16 冊 No. 695 | [T16n0695](https://github.com/cbeta-org/xml-p5/blob/master/T/T16/T16n0695.xml) | 2026-08-05 |
+| 佛說無量清淨平等覺經，後漢 支婁迦讖譯 | 大正藏第 12 冊 No. 361 | [T12n0361](https://github.com/cbeta-org/xml-p5/blob/master/T/T12/T12n0361.xml) | 2026-08-05 |
+| 阿彌陀經要解，明 智旭解 | 大正藏第 37 冊 No. 1762 | [T37n1762](https://github.com/cbeta-org/xml-p5/blob/master/T/T37/T37n1762.xml) | 2026-08-05 |
+| 無量壽經義疏，隋 慧遠撰 | 大正藏第 37 冊 No. 1745 | [T37n1745](https://github.com/cbeta-org/xml-p5/blob/master/T/T37/T37n1745.xml) | 2026-08-05 |
+| 無量壽經優波提舍，婆藪槃豆菩薩造，元魏 菩提流支譯 | 大正藏第 26 冊 No. 1524 | [T26n1524](https://github.com/cbeta-org/xml-p5/blob/master/T/T26/T26n1524.xml) | 2026-08-05 |
+| 往生淨土決疑行願二門，宋 遵式撰 | 大正藏第 47 冊 No. 1968 | [T47n1968](https://github.com/cbeta-org/xml-p5/blob/master/T/T47/T47n1968.xml) | 2026-08-05 |
+| 無量壽如來觀行供養儀軌，唐 不空譯 | 大正藏第 19 冊 No. 930 | [T19n0930](https://github.com/cbeta-org/xml-p5/blob/master/T/T19/T19n0930.xml) | 2026-08-05 |
+| 徹悟禪師語錄，清 了亮等集 | 卍續藏第 62 冊 No. 1182 | [X62n1182](https://github.com/cbeta-org/xml-p5/blob/master/X/X62/X62n1182.xml) | 2026-08-05 |
+| 阿彌陀經疏鈔，明 袾宏述 | 卍續藏第 22 冊 No. 424 | [X22n0424](https://github.com/cbeta-org/xml-p5/blob/master/X/X22/X22n0424.xml) | 2026-08-05 |
+| 十住毘婆沙論，聖者龍樹造，後秦 鳩摩羅什譯 | 大正藏第 26 冊 No. 1521 | [T26n1521](https://github.com/cbeta-org/xml-p5/blob/master/T/T26/T26n1521.xml) | 2026-08-05 |
+| 西歸直指，清 周夢顏彙集 | 卍續藏第 62 冊 No. 1173 | [X62n1173](https://github.com/cbeta-org/xml-p5/blob/master/X/X62/X62n1173.xml) | 2026-08-05 |
+| 報恩論，清 沈善登述 | 卍續藏第 62 冊 No. 1205 | [X62n1205](https://github.com/cbeta-org/xml-p5/blob/master/X/X62/X62n1205.xml) | 2026-11-16 |
+| 佛說大乘無量壽莊嚴經，宋 法賢譯 | 大正藏第 12 冊 No. 363 | [T12n0363](https://github.com/cbeta-org/xml-p5/blob/master/T/T12/T12n0363.xml) | 2026-08-05 |
+| 本願藥師經古迹，新羅 太賢撰 | 大正藏第 38 冊 No. 1770 | [T38n1770](https://github.com/cbeta-org/xml-p5/blob/master/T/T38/T38n1770.xml) | 2026-08-05 |
+| 藥師經直解，清 靈耀撰 | 卍續藏第 21 冊 No. 381 | [X21n0381](https://github.com/cbeta-org/xml-p5/blob/master/X/X21/X21n0381.xml) | 2026-08-05 |
+| 佛說灌頂經，東晉 帛尸梨蜜多羅譯 | 大正藏第 21 冊 No. 1331 | [T21n1331](https://github.com/cbeta-org/xml-p5/blob/master/T/T21/T21n1331.xml) | 2026-08-05 |
+| 藥師琉璃光七佛本願功德經，唐 義淨譯 | 大正藏第 14 冊 No. 451 | [T14n0451](https://github.com/cbeta-org/xml-p5/blob/master/T/T14/T14n0451.xml) | 2026-08-05 |
+| 藥師如來念誦儀軌，唐 不空譯 | 大正藏第 19 冊 No. 0924A | [T19n0924A](https://github.com/cbeta-org/xml-p5/blob/master/T/T19/T19n0924A.xml) | 2026-08-05 |
+| 梵網經，後秦 鳩摩羅什譯 | 大正藏第 24 冊 No. 1484 | [T24n1484](https://github.com/cbeta-org/xml-p5/blob/master/T/T24/T24n1484.xml) | 2026-08-05 |
+| 佛說藥師如來本願經，隋 達摩笈多譯 | 大正藏第 14 冊 No. 449 | [T14n0449](https://github.com/cbeta-org/xml-p5/blob/master/T/T14/T14n0449.xml) | 2026-08-05 |
 
-《太虛大師全書》（[TX28n0018](https://github.com/cbeta-org/xml-p5/blob/master/TX/TX28/TX28n0018.xml)，印順文教基金會 ©）列在同一節不屬於創用 CC 的文獻，這裡只短引兩句，不適用上面的授權條款。
+《太虛大師全書》（[TX14n0007](https://github.com/cbeta-org/xml-p5/blob/master/TX/TX14/TX14n0007.xml)、[TX28n0018](https://github.com/cbeta-org/xml-p5/blob/master/TX/TX28/TX28n0018.xml)，印順文教基金會 ©）列在同一節不屬於創用 CC 的文獻，這裡只短引六句，不適用上面的授權條款。
 
 各檔檔頭聲明：Available for non-commercial use when distributed with this header intact. 資料提供者見各檔檔頭，也抄錄在 [`works.json`](works.json) 的 `provider`。
 
