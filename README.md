@@ -59,6 +59,7 @@
 - `<資料夾>/img/`：法相圖檔。`image` 是開頭那張；每一條都可以用 `images` 放一張或多張，附上標題、年代、收藏處和來源網址
 - `docs/用語.md`：說明與白話的用語原則和對照例子
 - `tools/check.py`：核對引文，並填上卷次和行號
+- [`review/`](review/README.md)：資料來源校驗的規則、清單和結果
 - [`CBETA-LICENSE.md`](CBETA-LICENSE.md)、[`IMAGES.md`](IMAGES.md)：CBETA 聲明和圖片來源
 
 ## 新增一位佛菩薩
