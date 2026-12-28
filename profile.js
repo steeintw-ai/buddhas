@@ -117,7 +117,7 @@ const NOTICE = '<p class="notice"><b>閱讀之前，請先留意</b>本站的說
 const homeFooter = `<footer><div class="in"><h2>版權與來源</h2>
 ${NOTICE}
 <p>經文原文出自財團法人佛教電子佛典基金會（CBETA）「CBETA 電子佛典集成」，聲明全文、版本資訊和圖片來源列在各篇頁面最下方。</p>
-<p>原文，以及本站整理的說明與白話，都採用<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際授權條款</a>。古畫和塑像圖片屬公有領域（CC0），不受這項限制。</p></div></footer>`;
+<p>原文，以及本站整理的說明與白話，都採用<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際授權條款</a>。古畫和塑像圖片屬公有領域或 CC0，不受這項限制。</p></div></footer>`;
 const footer = (d, W) => {
   const art = [d.image, ...d.sections.flatMap(s => s.items.flatMap(i => i.images || []))];
   const used = [...new Set([...d.sections.flatMap(s => s.items.flatMap(i => i.quotes.map(q => q.w))), ...d.texts.map(t => t[0]), ...(d.also || [])])];
@@ -138,7 +138,7 @@ ${NOTICE}
 ${used.some(k => !W[k].file) ? `<h3>CBETA 以外的來源</h3>
 <ul>${used.filter(k => !W[k].file).map(k => `<li>《${esc(W[k].title)}》，${esc(W[k].by)}，不是 CBETA 的內容，只作短引，讀自<a href="${esc(W[k].url)}">${esc(W[k].site)}</a></li>`).join('')}</ul>` : ''}</details>
 <details><summary>圖像<span>${art.length} 件</span></summary>
-<p>都是公有領域（CC0）的作品。為了版面裁過邊、縮過尺寸，畫面本身沒有改動。</p>
+<p>都是公有領域或 CC0 的作品。為了版面裁過邊、縮過尺寸，標明「局部」的只取一部分，畫面本身沒有改動。</p>
 <ul>${art.map(m => `<li><a href="${esc(m.url)}">${esc(m.title)}</a>，${esc(m.by)}，${esc(m.from)}</li>`).join('')}</ul></details></div></footer>`;
 };
 
