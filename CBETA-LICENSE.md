@@ -141,6 +141,7 @@ CBETA XML TEI P5。這裡只節錄引用的段落，沒有收錄全文。
 | 藥師如來念誦儀軌，唐 不空譯 | 大正藏第 19 冊 No. 0924A | [T19n0924A](https://github.com/cbeta-org/xml-p5/blob/master/T/T19/T19n0924A.xml) | 2026-08-05 |
 | 梵網經，後秦 鳩摩羅什譯 | 大正藏第 24 冊 No. 1484 | [T24n1484](https://github.com/cbeta-org/xml-p5/blob/master/T/T24/T24n1484.xml) | 2026-08-05 |
 | 佛說藥師如來本願經，隋 達摩笈多譯 | 大正藏第 14 冊 No. 449 | [T14n0449](https://github.com/cbeta-org/xml-p5/blob/master/T/T14/T14n0449.xml) | 2026-08-05 |
+| 佛說如幻三摩地無量印法門經，宋 施護等譯 | 大正藏第 12 冊 No. 372 | [T12n0372](https://github.com/cbeta-org/xml-p5/blob/master/T/T12/T12n0372.xml) | 2026-08-05 |
 
 《太虛大師全書》（[TX14n0007](https://github.com/cbeta-org/xml-p5/blob/master/TX/TX14/TX14n0007.xml)、[TX28n0018](https://github.com/cbeta-org/xml-p5/blob/master/TX/TX28/TX28n0018.xml)，印順文教基金會 ©）列在同一節不屬於創用 CC 的文獻，這裡只短引六句，不適用上面的授權條款。
 
