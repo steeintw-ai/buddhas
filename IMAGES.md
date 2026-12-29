@@ -12,7 +12,7 @@
 | 楊枝淨水 | avalokiteshvara/img/gilt-bronze.jpg | 觀音菩薩像 | 銅鎏金，中國遼代，10 世紀 | 克利夫蘭美術館，1976.14 | [館藏頁](https://www.clevelandart.org/art/1976.14) |
 | 示現男相與女相 | avalokiteshvara/img/sandstone.jpg | 觀音菩薩像 | 砂岩彩繪，中國北齊晚期到隋初，6 世紀後期到 7 世紀初 | 克利夫蘭美術館，1962.162 | [館藏頁](https://www.clevelandart.org/art/1962.162) |
 | 示現男相與女相 | avalokiteshvara/img/south-sea.jpg | 南海觀音像 | 德化窯白瓷，中國福建，17 世紀 | 克利夫蘭美術館，1950.579 | [館藏頁](https://www.clevelandart.org/art/1950.579) |
-| 白衣觀世音 | avalokiteshvara/img/bamboo.jpg | 白衣觀音圖 | 張月湖畫，紙本水墨，中國南宋，13 世紀後期 | 克利夫蘭美術館，1972.160 | [館藏頁](https://www.clevelandart.org/art/1972.160) |
+| 白衣觀世音 | avalokiteshvara/img/bamboo.jpg | 白衣觀音圖 | 傳張月壺畫，紙本水墨，中國南宋，13 世紀後期 | 克利夫蘭美術館，1972.160 | [館藏頁](https://www.clevelandart.org/art/1972.160) |
 | 六字大明咒：菩薩的微妙本心 | avalokiteshvara/img/six-syllables.jpg | 四臂觀音像 | 高嶺石雕，西藏，約 13 世紀 | 克利夫蘭美術館，1989.4 | [館藏頁](https://www.clevelandart.org/art/1989.4) |
 | 極樂世界：阿彌陀佛的脇侍 | avalokiteshvara/img/amitabha-triad.jpg | 阿彌陀三尊圖 | 絹本設色，中國明代，可能是 15 世紀 | 克利夫蘭美術館，1961.135 | [館藏頁](https://www.clevelandart.org/art/1961.135) |
 | 持金剛臺，接引往生 | avalokiteshvara/img/lotus-dais.jpg | 觀音菩薩像 | 木雕漆箔，日本鎌倉時代，13 世紀初 | 克利夫蘭美術館，1919.913 | [館藏頁](https://www.clevelandart.org/art/1919.913) |
